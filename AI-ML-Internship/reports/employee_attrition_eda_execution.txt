@@ -1,0 +1,54 @@
+   Age  MonthlyIncome  YearsAtCompany OverTime  JobSatisfaction Attrition
+0   29          71681               5      Yes                2        No
+1   45         139608              14       No                1        No
+2   27          26704               3       No                3        No
+3   56          28534              23       No                3        No
+4   57          79600               5       No                2        No
+5   24          98375              18       No                2        No
+6   44          72126              18       No                1        No
+7   52         120499              15       No                2        No
+8   34         103044              14       No                4       Yes
+9   47          74408              12       No                4        No
+
+Summary:
+                Age  MonthlyIncome  ...  JobSatisfaction Attrition
+count   160.000000     160.000000  ...       160.000000       160
+unique         NaN            NaN  ...              NaN         2
+top            NaN            NaN  ...              NaN        No
+freq           NaN            NaN  ...              NaN       131
+mean     41.400000   88405.093750  ...         2.456250       NaN
+std      11.127732   39260.409191  ...         1.131854       NaN
+min      21.000000   18186.000000  ...         1.000000       NaN
+25%      32.000000   55644.250000  ...         1.000000       NaN
+50%      43.000000   89522.000000  ...         3.000000       NaN
+75%      51.000000  120754.500000  ...         3.000000       NaN
+max      59.000000  149372.000000  ...         4.000000       NaN
+
+[11 rows x 6 columns]
+
+Missing values:
+ Age                0
+MonthlyIncome      0
+YearsAtCompany     0
+OverTime           0
+JobSatisfaction    0
+Attrition          0
+dtype: int64
+
+Attrition distribution (%):
+ Attrition
+No     81.9
+Yes    18.1
+Name: proportion, dtype: float64
+
+Task 1 scope: initial EDA only; no prediction model is trained.
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

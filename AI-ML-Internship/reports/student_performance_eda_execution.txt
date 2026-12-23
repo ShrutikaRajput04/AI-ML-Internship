@@ -1,0 +1,63 @@
+First 10 rows:
+   Student_ID  Study_Hours  Attendance  Math_Score  Science_Score  English_Score
+0     STU001          2.4        84.7        57.8           55.5           72.2
+1     STU002          6.1        94.7        75.5           84.9           79.2
+2     STU003          4.7        71.0        63.0           64.5           49.0
+3     STU004          4.0        69.3        56.1           43.2           53.3
+4     STU005          3.8        69.1        61.6           68.7           64.4
+5     STU006          7.3        60.3        77.7           67.4           85.1
+6     STU007          8.2        84.8       100.0           97.4           85.8
+7     STU008          2.4        91.9        71.4           72.6           62.8
+8     STU009          6.2        76.3        87.4            NaN           83.4
+9     STU010          3.4        80.1        77.9           68.5           73.7
+
+Missing values:
+ Student_ID       0
+Study_Hours      0
+Attendance       0
+Math_Score       0
+Science_Score    3
+English_Score    0
+dtype: int64
+
+Duplicate records: 1
+
+Descriptive statistics:
+        Math_Score  Science_Score  English_Score
+count  120.000000     120.000000     120.000000
+mean    71.431667      69.056667      70.301667
+std     14.604920      13.579475      12.409145
+min     41.300000      36.100000      38.800000
+25%     61.600000      59.725000      62.750000
+50%     70.550000      67.900000      71.400000
+75%     80.950000      77.875000      78.250000
+max    100.000000     100.000000     100.000000
+
+Mean:
+ Math_Score       71.431667
+Science_Score    69.056667
+English_Score    70.301667
+dtype: float64
+
+Median:
+ Math_Score       70.55
+Science_Score    67.90
+English_Score    71.40
+dtype: float64
+
+Mode:
+ Math_Score       61.8
+Science_Score    67.9
+English_Score    83.8
+Name: 0, dtype: float64
+Cleaned dataset saved.
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

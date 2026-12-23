@@ -24,3 +24,19 @@ jupyter notebook
 ```
 
 Employee attrition is explored only; no predictive model is trained in Task 1.
+
+## Major Project: AI-Based Employee Attrition Prediction System
+
+### Task 1 Progress
+
+- Created the project repository and folder structure.
+- Configured Git version control.
+- Added the employee attrition dataset.
+- Performed initial Exploratory Data Analysis (EDA).
+- Identified missing values and explored attrition distribution.
+- Documented initial observations.
+
+### Current Scope
+
+Task 1 focuses on environment setup, dataset exploration,
+and documentation. No predictive model has been trained.
